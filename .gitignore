@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env
+.env.*.local
+private/
+artifacts/private/
+*.tsbuildinfo
+next-env.d.ts
+.renderer-jobs/

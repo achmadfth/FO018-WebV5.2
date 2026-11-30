@@ -1,0 +1,7 @@
+**
+!renderer/
+!renderer/Dockerfile
+!renderer/fonts.conf
+!renderer/queue_worker.py
+!scripts/
+!scripts/render_document.py

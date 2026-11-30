@@ -1,0 +1,1757 @@
+{
+  "master": "assets/template.docx",
+  "count": 193,
+  "scheduleCount": 140,
+  "metadata": {
+    "code": "FO-018-PTI.1.2026",
+    "effectiveDate": "24 Februari 2026",
+    "revision": 0,
+    "pages": "PAGE/NUMPAGES rendered by document engine"
+  },
+  "fields": [
+    {
+      "websiteSection": "Identitas dokumen",
+      "openXmlField": "NomorAgenda",
+      "label": "Nomor Agenda",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "NamaKetua",
+      "label": "Nama Lengkap",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "JabatanKetua",
+      "label": "Jabatan",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "NIPKetua",
+      "label": "NIP",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "Prodi",
+      "label": "Prodi/Bidang Minat",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "KelompokKeilmuan",
+      "label": "Kelompok Keilmuan",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "Telepon",
+      "label": "Telp/HP",
+      "type": "text",
+      "maxLength": 60,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "Email",
+      "label": "E-mail",
+      "type": "email",
+      "maxLength": 254,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "Anggota1_1",
+      "label": "Anggota 1 — Nama dan Gelar Akademik",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "Anggota1_2",
+      "label": "Anggota 1 — NIP / NPM",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "Anggota1_3",
+      "label": "Anggota 1 — Bidang Ilmu / Kelas",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "Anggota2_1",
+      "label": "Anggota 2 — Nama dan Gelar Akademik",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "Anggota2_2",
+      "label": "Anggota 2 — NIP / NPM",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "Anggota2_3",
+      "label": "Anggota 2 — Bidang Ilmu / Kelas",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "Anggota3_1",
+      "label": "Anggota 3 — Nama dan Gelar Akademik",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "Anggota3_2",
+      "label": "Anggota 3 — NIP / NPM",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Tim pelaksana",
+      "openXmlField": "Anggota3_3",
+      "label": "Anggota 3 — Bidang Ilmu / Kelas",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Rincian penelitian",
+      "openXmlField": "Judul",
+      "label": "Tema/Judul Penelitian",
+      "type": "textarea",
+      "maxLength": 1500,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Rincian penelitian",
+      "openXmlField": "Lama",
+      "label": "Lama Penelitian (dalam minggu)",
+      "type": "integer",
+      "maxLength": 4,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Rincian penelitian",
+      "openXmlField": "Biaya",
+      "label": "Biaya Penelitian (dalam rupiah)",
+      "type": "money",
+      "maxLength": 15,
+      "readOnly": false,
+      "exportRule": "Integer rupiah, format tampilan Indonesia"
+    },
+    {
+      "websiteSection": "Rincian penelitian",
+      "openXmlField": "Jenis",
+      "label": "Jenis Penelitian (dasar/terapan)",
+      "type": "select",
+      "maxLength": 7,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Rincian penelitian",
+      "openXmlField": "CPL",
+      "label": "CPL Program Studi Terkait",
+      "type": "textarea",
+      "maxLength": 5000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Rincian penelitian",
+      "openXmlField": "TemaRIP",
+      "label": "Tema RIP Terkait",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Rincian penelitian",
+      "openXmlField": "Mitra",
+      "label": "Mitra Penelitian",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Rincian penelitian",
+      "openXmlField": "Adopsi",
+      "label": "Potensi Adopsi Luaran",
+      "type": "textarea",
+      "maxLength": 5000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Luaran dan sarana",
+      "openXmlField": "Luaran1_1",
+      "label": "Target output (luaran) 1 — Nama/Jenis output",
+      "type": "text",
+      "maxLength": 1000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Luaran dan sarana",
+      "openXmlField": "Luaran1_2",
+      "label": "Luaran 1 — Jumlah",
+      "type": "integer",
+      "maxLength": 7,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Luaran dan sarana",
+      "openXmlField": "Luaran2_1",
+      "label": "Target output (luaran) 2 — Nama/Jenis output",
+      "type": "text",
+      "maxLength": 1000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Luaran dan sarana",
+      "openXmlField": "Luaran2_2",
+      "label": "Luaran 2 — Jumlah",
+      "type": "integer",
+      "maxLength": 7,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Luaran dan sarana",
+      "openXmlField": "Sarana1_1",
+      "label": "Sarana/Prasarana 1 — Nama Sarana/Prasarana",
+      "type": "text",
+      "maxLength": 1000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Luaran dan sarana",
+      "openXmlField": "Sarana1_2",
+      "label": "Sarana/Prasarana 1 — Jumlah",
+      "type": "integer",
+      "maxLength": 7,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Luaran dan sarana",
+      "openXmlField": "Sarana2_1",
+      "label": "Sarana/Prasarana 2 — Nama Sarana/Prasarana",
+      "type": "text",
+      "maxLength": 1000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Luaran dan sarana",
+      "openXmlField": "Sarana2_2",
+      "label": "Sarana/Prasarana 2 — Jumlah",
+      "type": "integer",
+      "maxLength": 7,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Substansi penelitian",
+      "openXmlField": "Abstrak",
+      "label": "ABSTRAK",
+      "type": "textarea",
+      "maxLength": 30000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Substansi penelitian",
+      "openXmlField": "Pendahuluan1",
+      "label": "1.1. Latar Belakang",
+      "type": "textarea",
+      "maxLength": 30000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Substansi penelitian",
+      "openXmlField": "Pendahuluan2",
+      "label": "1.2. Perumusan Masalah",
+      "type": "textarea",
+      "maxLength": 30000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Substansi penelitian",
+      "openXmlField": "Pendahuluan3",
+      "label": "1.3. Tujuan Penelitian",
+      "type": "textarea",
+      "maxLength": 30000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Substansi penelitian",
+      "openXmlField": "Pendahuluan4",
+      "label": "1.4. Urgensi (Keutamaan) Penelitian",
+      "type": "textarea",
+      "maxLength": 30000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Substansi penelitian",
+      "openXmlField": "StudiPustaka",
+      "label": "BAB II. STUDI PUSTAKA",
+      "type": "textarea",
+      "maxLength": 30000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Substansi penelitian",
+      "openXmlField": "MetodePenelitian",
+      "label": "BAB III. METODE PENELITIAN",
+      "type": "textarea",
+      "maxLength": 30000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Pembiayaan dan pustaka",
+      "openXmlField": "Anggaran1",
+      "label": "Deskripsi",
+      "type": "text",
+      "maxLength": 2000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Pembiayaan dan pustaka",
+      "openXmlField": "Anggaran2",
+      "label": "Rincian",
+      "type": "textarea",
+      "maxLength": 5000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Pembiayaan dan pustaka",
+      "openXmlField": "Anggaran3",
+      "label": "Biaya (rupiah)",
+      "type": "money",
+      "maxLength": 15,
+      "readOnly": false,
+      "exportRule": "Integer rupiah, format tampilan Indonesia"
+    },
+    {
+      "websiteSection": "Pembiayaan dan pustaka",
+      "openXmlField": "TotalAnggaran",
+      "label": "Jumlah (dihitung otomatis)",
+      "type": "money",
+      "maxLength": 15,
+      "readOnly": true,
+      "exportRule": "Integer rupiah, format tampilan Indonesia"
+    },
+    {
+      "websiteSection": "Pembiayaan dan pustaka",
+      "openXmlField": "DaftarPustaka",
+      "label": "DAFTAR PUSTAKA",
+      "type": "textarea",
+      "maxLength": 30000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Pengesahan",
+      "openXmlField": "Kota",
+      "label": "Tempat",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Pengesahan",
+      "openXmlField": "TanggalPengesahan",
+      "label": "Tanggal",
+      "type": "date",
+      "maxLength": 10,
+      "readOnly": false,
+      "exportRule": "Date-only, dd bulan yyyy"
+    },
+    {
+      "websiteSection": "Pengesahan",
+      "openXmlField": "NamaKaprodi",
+      "label": "Mengetahui, Ketua Program Studi",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Pengesahan",
+      "openXmlField": "NamaPelaksana",
+      "label": "Pelaksana",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Pengesahan",
+      "openXmlField": "NamaKepalaPPM",
+      "label": "Menyetujui, Kepala Pusat PPM",
+      "type": "text",
+      "maxLength": 300,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Lampiran",
+      "openXmlField": "Lampiran1",
+      "label": "1. Keterangan poster / nomor telepon penyelenggara seminar atau konferensi",
+      "type": "textarea",
+      "maxLength": 5000,
+      "readOnly": false,
+      "exportRule": "Teks biasa; keterangan diikuti URL pada baris baru jika keduanya terisi, tanpa tautan",
+      "additionalInput": {
+        "formField": "LampiranWebsite",
+        "label": "Alamat situs web penyelenggara (opsional)",
+        "type": "url",
+        "maxLength": 2048,
+        "optional": true
+      }
+    },
+    {
+      "websiteSection": "Lampiran",
+      "openXmlField": "Lampiran2",
+      "label": "2.",
+      "type": "textarea",
+      "maxLength": 5000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Lampiran",
+      "openXmlField": "Lampiran3",
+      "label": "3. Abstrak atau Full Paper (jika sudah ada)",
+      "type": "textarea",
+      "maxLength": 5000,
+      "readOnly": false,
+      "exportRule": "Plain text; paragraf dipertahankan"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_1",
+      "label": "Pengajuan Usulan Penelitian — minggu 1",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_2",
+      "label": "Pengajuan Usulan Penelitian — minggu 2",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_3",
+      "label": "Pengajuan Usulan Penelitian — minggu 3",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_4",
+      "label": "Pengajuan Usulan Penelitian — minggu 4",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_5",
+      "label": "Pengajuan Usulan Penelitian — minggu 5-12",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_6",
+      "label": "Pengajuan Usulan Penelitian — minggu 13",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_7",
+      "label": "Pengajuan Usulan Penelitian — minggu 14",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_8",
+      "label": "Pengajuan Usulan Penelitian — minggu 15-19",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_9",
+      "label": "Pengajuan Usulan Penelitian — minggu 22-22",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_10",
+      "label": "Pengajuan Usulan Penelitian — minggu 23-24",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_11",
+      "label": "Pengajuan Usulan Penelitian — minggu 25-37",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_12",
+      "label": "Pengajuan Usulan Penelitian — minggu 38-40",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_13",
+      "label": "Pengajuan Usulan Penelitian — minggu 40-46",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal1_14",
+      "label": "Pengajuan Usulan Penelitian — minggu 46-48",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_1",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 1",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_2",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 2",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_3",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 3",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_4",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 4",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_5",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 5-12",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_6",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 13",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_7",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 14",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_8",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 15-19",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_9",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 22-22",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_10",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 23-24",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_11",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 25-37",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_12",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 38-40",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_13",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 40-46",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal2_14",
+      "label": "Seleksi Usulan Penelitian (Presentasi) — minggu 46-48",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_1",
+      "label": "Keputusan Penelitian — minggu 1",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_2",
+      "label": "Keputusan Penelitian — minggu 2",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_3",
+      "label": "Keputusan Penelitian — minggu 3",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_4",
+      "label": "Keputusan Penelitian — minggu 4",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_5",
+      "label": "Keputusan Penelitian — minggu 5-12",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_6",
+      "label": "Keputusan Penelitian — minggu 13",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_7",
+      "label": "Keputusan Penelitian — minggu 14",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_8",
+      "label": "Keputusan Penelitian — minggu 15-19",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_9",
+      "label": "Keputusan Penelitian — minggu 22-22",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_10",
+      "label": "Keputusan Penelitian — minggu 23-24",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_11",
+      "label": "Keputusan Penelitian — minggu 25-37",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_12",
+      "label": "Keputusan Penelitian — minggu 38-40",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_13",
+      "label": "Keputusan Penelitian — minggu 40-46",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal3_14",
+      "label": "Keputusan Penelitian — minggu 46-48",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_1",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 1",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_2",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 2",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_3",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 3",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_4",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 4",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_5",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 5-12",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_6",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 13",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_7",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 14",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_8",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 15-19",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_9",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 22-22",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_10",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 23-24",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_11",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 25-37",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_12",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 38-40",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_13",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 40-46",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal4_14",
+      "label": "Penandatanganan Kontrak Penelitian — minggu 46-48",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_1",
+      "label": "Pelaksanaan Penelitian — minggu 1",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_2",
+      "label": "Pelaksanaan Penelitian — minggu 2",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_3",
+      "label": "Pelaksanaan Penelitian — minggu 3",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_4",
+      "label": "Pelaksanaan Penelitian — minggu 4",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_5",
+      "label": "Pelaksanaan Penelitian — minggu 5-12",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_6",
+      "label": "Pelaksanaan Penelitian — minggu 13",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_7",
+      "label": "Pelaksanaan Penelitian — minggu 14",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_8",
+      "label": "Pelaksanaan Penelitian — minggu 15-19",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_9",
+      "label": "Pelaksanaan Penelitian — minggu 22-22",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_10",
+      "label": "Pelaksanaan Penelitian — minggu 23-24",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_11",
+      "label": "Pelaksanaan Penelitian — minggu 25-37",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_12",
+      "label": "Pelaksanaan Penelitian — minggu 38-40",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_13",
+      "label": "Pelaksanaan Penelitian — minggu 40-46",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal5_14",
+      "label": "Pelaksanaan Penelitian — minggu 46-48",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_1",
+      "label": "Laporan Kemajuan — minggu 1",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_2",
+      "label": "Laporan Kemajuan — minggu 2",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_3",
+      "label": "Laporan Kemajuan — minggu 3",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_4",
+      "label": "Laporan Kemajuan — minggu 4",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_5",
+      "label": "Laporan Kemajuan — minggu 5-12",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_6",
+      "label": "Laporan Kemajuan — minggu 13",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_7",
+      "label": "Laporan Kemajuan — minggu 14",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_8",
+      "label": "Laporan Kemajuan — minggu 15-19",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_9",
+      "label": "Laporan Kemajuan — minggu 22-22",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_10",
+      "label": "Laporan Kemajuan — minggu 23-24",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_11",
+      "label": "Laporan Kemajuan — minggu 25-37",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_12",
+      "label": "Laporan Kemajuan — minggu 38-40",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_13",
+      "label": "Laporan Kemajuan — minggu 40-46",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal6_14",
+      "label": "Laporan Kemajuan — minggu 46-48",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_1",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 1",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_2",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 2",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_3",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 3",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_4",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 4",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_5",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 5-12",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_6",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 13",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_7",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 14",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_8",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 15-19",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_9",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 22-22",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_10",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 23-24",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_11",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 25-37",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_12",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 38-40",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_13",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 40-46",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal7_14",
+      "label": "Pemantauan Pelaksanaan Penelitian — minggu 46-48",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_1",
+      "label": "Laporan Hasil Penelitian — minggu 1",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_2",
+      "label": "Laporan Hasil Penelitian — minggu 2",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_3",
+      "label": "Laporan Hasil Penelitian — minggu 3",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_4",
+      "label": "Laporan Hasil Penelitian — minggu 4",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_5",
+      "label": "Laporan Hasil Penelitian — minggu 5-12",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_6",
+      "label": "Laporan Hasil Penelitian — minggu 13",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_7",
+      "label": "Laporan Hasil Penelitian — minggu 14",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_8",
+      "label": "Laporan Hasil Penelitian — minggu 15-19",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_9",
+      "label": "Laporan Hasil Penelitian — minggu 22-22",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_10",
+      "label": "Laporan Hasil Penelitian — minggu 23-24",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_11",
+      "label": "Laporan Hasil Penelitian — minggu 25-37",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_12",
+      "label": "Laporan Hasil Penelitian — minggu 38-40",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_13",
+      "label": "Laporan Hasil Penelitian — minggu 40-46",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal8_14",
+      "label": "Laporan Hasil Penelitian — minggu 46-48",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_1",
+      "label": "Seminar Hasil Penelitian — minggu 1",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_2",
+      "label": "Seminar Hasil Penelitian — minggu 2",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_3",
+      "label": "Seminar Hasil Penelitian — minggu 3",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_4",
+      "label": "Seminar Hasil Penelitian — minggu 4",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_5",
+      "label": "Seminar Hasil Penelitian — minggu 5-12",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_6",
+      "label": "Seminar Hasil Penelitian — minggu 13",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_7",
+      "label": "Seminar Hasil Penelitian — minggu 14",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_8",
+      "label": "Seminar Hasil Penelitian — minggu 15-19",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_9",
+      "label": "Seminar Hasil Penelitian — minggu 22-22",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_10",
+      "label": "Seminar Hasil Penelitian — minggu 23-24",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_11",
+      "label": "Seminar Hasil Penelitian — minggu 25-37",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_12",
+      "label": "Seminar Hasil Penelitian — minggu 38-40",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_13",
+      "label": "Seminar Hasil Penelitian — minggu 40-46",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal9_14",
+      "label": "Seminar Hasil Penelitian — minggu 46-48",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_1",
+      "label": "Publikasi Hasil Penelitian — minggu 1",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_2",
+      "label": "Publikasi Hasil Penelitian — minggu 2",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_3",
+      "label": "Publikasi Hasil Penelitian — minggu 3",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_4",
+      "label": "Publikasi Hasil Penelitian — minggu 4",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_5",
+      "label": "Publikasi Hasil Penelitian — minggu 5-12",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_6",
+      "label": "Publikasi Hasil Penelitian — minggu 13",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_7",
+      "label": "Publikasi Hasil Penelitian — minggu 14",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_8",
+      "label": "Publikasi Hasil Penelitian — minggu 15-19",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_9",
+      "label": "Publikasi Hasil Penelitian — minggu 22-22",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_10",
+      "label": "Publikasi Hasil Penelitian — minggu 23-24",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_11",
+      "label": "Publikasi Hasil Penelitian — minggu 25-37",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_12",
+      "label": "Publikasi Hasil Penelitian — minggu 38-40",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_13",
+      "label": "Publikasi Hasil Penelitian — minggu 40-46",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    },
+    {
+      "websiteSection": "Jadwal penelitian",
+      "openXmlField": "Jadwal10_14",
+      "label": "Publikasi Hasil Penelitian — minggu 46-48",
+      "type": "checkbox",
+      "maxLength": 1,
+      "readOnly": false,
+      "exportRule": "true → x; false → kosong"
+    }
+  ]
+}

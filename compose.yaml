@@ -1,0 +1,67 @@
+name: fo018-web-v5
+services:
+  database:
+    image: postgres:17-alpine
+    ports:
+      - "127.0.0.1:55425:5432"
+    environment:
+      POSTGRES_DB: fo018
+      POSTGRES_USER: fo018
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run node scripts/bootstrap.mjs first}
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fo018 -d fo018"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+  renderer:
+    image: fo018-renderer:v5
+    build:
+      context: .
+      dockerfile: renderer/Dockerfile
+    network_mode: none
+    read_only: true
+    user: "${RENDER_UID:-65532}:${RENDER_GID:-65532}"
+    environment:
+      HOME: /tmp
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 768m
+    cpus: 1.5
+    pids_limit: 128
+    memswap_limit: 768m
+    init: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=268435456,mode=1777
+    ulimits:
+      nofile:
+        soft: 256
+        hard: 256
+    volumes:
+      - type: bind
+        source: ${RENDER_QUEUE_DIR:-./.renderer-jobs}
+        target: /queue
+        bind:
+          create_host_path: false
+    restart: unless-stopped
+  scanner:
+    image: clamav/clamav:1.4
+    ports:
+      - "127.0.0.1:${FO018_CLAMD_PORT:-33319}:3310"
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 4g
+    healthcheck:
+      test: ["CMD", "clamdscan", "--ping", "1"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+      start_period: 90s
+    volumes:
+      - clamav:/var/lib/clamav
+      - ./deploy/clamd.conf:/etc/clamav/clamd.conf:ro
+    restart: unless-stopped
+volumes:
+  database:
+  clamav:

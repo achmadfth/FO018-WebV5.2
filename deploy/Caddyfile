@@ -1,0 +1,35 @@
+# Run Caddy on the SAME dedicated host as the loopback-bound Next service.
+# Set FO018_DOMAIN and FO018_PROXY_SECRET in the service environment.
+# The secret must match the app. Never expose port 3025 beyond loopback.
+{
+    auto_https disable_redirects
+    servers {
+        timeouts {
+            read_header 10s
+            read_body 35s
+            idle 1m
+        }
+    }
+}
+
+http://{$FO018_DOMAIN} {
+    @api path /api /api/*
+    handle @api {
+        respond "HTTPS required" 426
+    }
+    handle {
+        redir https://{host}{uri} 308
+    }
+}
+
+{$FO018_DOMAIN} {
+    request_body {
+        max_size 10551296
+    }
+    reverse_proxy 127.0.0.1:3025 {
+        header_up X-FO018-Proxy-Key {$FO018_PROXY_SECRET}
+        header_up X-FO018-Client-IP {remote_host}
+        header_up -X-Forwarded-For
+    }
+    header Strict-Transport-Security "max-age=31536000; includeSubDomains"
+}

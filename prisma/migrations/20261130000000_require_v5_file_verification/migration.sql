@@ -1,0 +1,1 @@
+ALTER TABLE "Attachment" ADD COLUMN "v5Verified" BOOLEAN NOT NULL DEFAULT false;

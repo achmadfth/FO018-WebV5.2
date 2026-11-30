@@ -1,0 +1,115 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id            String    @id
+  name          String
+  email         String    @unique
+  emailVerified Boolean   @default(false)
+  image         String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  sessions      Session[]
+  accounts      Account[]
+  drafts        Draft[]
+}
+
+model Session {
+  id           String   @id
+  expiresAt    DateTime
+  token        String   @unique
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  ipAddress    String?
+  userAgent    String?
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lastActiveAt DateTime @default(now())
+  csrfToken    String   @default(uuid())
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model Account {
+  id                     String    @id
+  accountId              String
+  providerId             String
+  userId                 String
+  user                   User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken            String?
+  refreshToken           String?
+  idToken                String?
+  accessTokenExpiresAt   DateTime?
+  refreshTokenExpiresAt  DateTime?
+  scope                  String?
+  password               String?
+  createdAt              DateTime  @default(now())
+  updatedAt              DateTime  @updatedAt
+
+  @@index([userId])
+  @@unique([providerId, accountId])
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([identifier])
+}
+
+model Draft {
+  id          String       @id @default(uuid()) @db.Uuid
+  ownerId     String
+  owner       User         @relation(fields: [ownerId], references: [id], onDelete: Restrict)
+  title       String
+  revision    Int          @default(1)
+  data        Json
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  attachments Attachment[]
+
+  @@index([ownerId, updatedAt])
+}
+
+model Attachment {
+  id         String   @id @default(uuid()) @db.Uuid
+  draftId    String   @db.Uuid
+  draft      Draft    @relation(fields: [draftId], references: [id], onDelete: Cascade)
+  slot       Int
+  name       String
+  storageKey String   @unique
+  size       Int
+  mime       String
+  v5Verified Boolean  @default(false)
+  createdAt  DateTime @default(now())
+
+  @@index([draftId])
+}
+
+model RateLimitBucket {
+  key       String   @id
+  count     Int
+  expiresAt DateTime
+
+  @@index([expiresAt])
+}
+
+model FileCleanupJob {
+  draftId   String   @id @db.Uuid
+  createdAt DateTime @default(now())
+}
+
+model StoredFileCleanupJob {
+  storageKey String   @id
+  createdAt  DateTime @default(now())
+}
