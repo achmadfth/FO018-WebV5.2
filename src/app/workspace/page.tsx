@@ -50,6 +50,5 @@ export default function Workspace() {
     <section className="draft-list" aria-labelledby="drafts-heading"><h2 id="drafts-heading">Draf tersimpan</h2>
       {loading ? <p role="status">Memuat draf…</p> : drafts.length === 0 ? <div className="empty-state"><h3>Belum ada draf</h3><p>Buat draf pertama Anda melalui formulir di atas.</p></div> : <ul>{drafts.map(draft => <li key={draft.id}><div><a className="draft-title" href={`/workspace/${draft.id}`}>{draft.title}</a><p className="muted">Diperbarui {formatDate(draft.updatedAt)} · Revisi simpan {draft.revision}</p></div><div className="row-actions"><a className="button-secondary" href={`/workspace/${draft.id}`}>Buka<span className="sr-only"> {draft.title}</span></a><button type="button" className="button-link danger-text" disabled={!!busy} onClick={() => void remove(draft)}>{busy === draft.id ? 'Menghapus…' : 'Hapus'}<span className="sr-only"> {draft.title}</span></button></div></li>)}</ul>}
     </section>
-    <p className="notice">Draf tidak dikirim ke institusi melalui aplikasi ini. Pastikan isi dan persyaratan pengajuan diperiksa sebelum digunakan.</p>
   </main></Shell>;
 }

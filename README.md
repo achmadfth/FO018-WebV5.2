@@ -61,4 +61,6 @@ Jalankan Node di loopback (`3025`), sebagai akun tanpa akses Docker dan tanpa mo
 
 Gunakan TLS dan origin `BETTER_AUTH_URL` yang sama dengan origin browser; contoh edge ada di `deploy/Caddyfile`. Gunakan `BETTER_AUTH_SECRET` acak, nonaktifkan pendaftaran bila tidak diizinkan, dan samakan `FO018_PROXY_SECRET` pada edge serta aplikasi. Jangan gunakan kredensial lokal atau peran DB superuser pada runtime produksi. Gunakan akun migrasi terpisah, kebijakan retensi, backup terenkripsi, pemantauan, dan pembaruan image renderer.
 
+Dengan `AUTH_ALLOW_SIGNUP=false`, halaman masuk mengarahkan pengguna yang belum memiliki akun ke pengelola, dan API tetap menolak pendaftaran mandiri.
+
 Pengujian lokal tidak mencakup seluruh ASVS L2 atau deployment produksi. Kontrol lain, termasuk MFA dan pemeriksaan sandi bocor, berada di luar lingkup perubahan ini.

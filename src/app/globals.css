@@ -28,7 +28,6 @@ button, a, p, h1, h2, h3, h4, dd, strong { overflow-wrap: anywhere; }
 .brand > span { display: flex; flex-direction: column; line-height: 1.4; }
 .brand strong { font-size: 1.2rem; letter-spacing: .06em; }
 .brand > span > span { font-size: .8rem; color: var(--muted); }
-.header-meta { display: flex; flex-direction: column; font-size: .77rem; color: var(--muted); border-left: 1px solid var(--line); padding-left: 28px; }
 .account { margin-left: auto; display: flex; align-items: center; gap: 20px; font-size: .85rem; }
 .account > span { max-width: 200px; }
 .account-settings { padding: 9px max(24px, calc((100vw - 1264px) / 2)); font-size: .8rem; border-bottom: 1px solid var(--line); background: var(--paper); color: var(--muted); }
@@ -36,7 +35,6 @@ button, a, p, h1, h2, h3, h4, dd, strong { overflow-wrap: anywhere; }
 .account-settings form { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 20px; padding: 22px 0 8px; max-width: 850px; color: var(--ink); }
 .account-settings .field { flex: 1 1 230px; }
 .account-settings button { margin-top: 30px; }
-.site-footer { max-width: 1264px; margin: 50px auto 0; border-top: 1px solid var(--line); padding: 22px 24px 30px; font-size: .77rem; color: var(--muted); }
 .page-width { max-width: 1120px; margin: 0 auto; padding: 56px 24px 24px; }
 .eyebrow { font-size: .72rem; letter-spacing: .13em; text-transform: uppercase; font-weight: 600; color: var(--green); margin-bottom: 12px; }
 .muted { color: var(--muted); }
@@ -92,7 +90,7 @@ input:disabled, textarea:disabled, select:disabled { background: #f0f2ee; }
 .new-draft .field { flex: 1; }
 .new-draft button { margin-top: 30px; }
 .draft-list > h2 { font-size: 1.1rem; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
-.draft-list > ul { padding: 0; list-style: none; margin: 0 0 32px; }
+.draft-list > ul { padding: 0; list-style: none; margin: 0; }
 .draft-list li { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 0; border-bottom: 1px solid var(--line); margin: 0; }
 .draft-title { font-size: 1.05rem; font-weight: 600; text-decoration: none; }
 .draft-list li p { font-size: .8rem; margin-top: 7px; }
@@ -101,13 +99,13 @@ input:disabled, textarea:disabled, select:disabled { background: #f0f2ee; }
 .empty-state h3 { color: var(--ink); margin-bottom: 8px; }
 .loading-page { min-height: 55vh; }
 .editor-page { max-width: 1312px; margin: 0 auto; padding: 28px 24px; }
-.back-link { font-size: .84rem; text-decoration: none; }
-.editor-title { display: flex; justify-content: space-between; gap: 30px; align-items: center; margin: 22px 0; }
-.editor-title .eyebrow { margin-bottom: 6px; font-size: .67rem; }
+.back-link { font-size: 1rem; font-weight: 600; text-underline-offset: .2em; }
+.editor-title { display: flex; justify-content: space-between; gap: 16px 30px; align-items: flex-start; margin: 18px 0; }
+.editor-title .eyebrow { margin-bottom: 6px; font-size: .875rem; letter-spacing: .06em; }
 .editor-title h1 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
-.save-state { display: flex; flex-direction: column; text-align: right; font-size: .8rem; min-width: 180px; }
+.save-state { display: flex; flex-direction: column; gap: 2px; text-align: right; font-size: 1rem; flex: 0 1 180px; }
 .save-state strong { color: var(--green); }
-.save-state span { color: var(--muted); font-size: .72rem; }
+.save-state span { color: var(--muted); font-size: .875rem; }
 .state-failed strong, .state-conflict strong, .state-invalid strong { color: var(--error); }
 .editor-toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 18px 0 22px; border-bottom: 1px solid var(--line); }
 .editor-toolbar .button, .editor-toolbar .button-secondary { font-size: .8rem; padding: 9px 13px; }
@@ -185,7 +183,6 @@ input:disabled, textarea:disabled, select:disabled { background: #f0f2ee; }
 .pdf-dialog > .button { align-self: flex-start; }
 @media (max-width: 1000px) {
   .site-header { padding: 18px 24px; gap: 22px; }
-  .header-meta { display: none; }
   .auth-layout { gap: 45px; grid-template-columns: 1fr 370px; }
   .editor-layout { grid-template-columns: 190px minmax(0, 1fr); gap: 24px; }
   .form-section { padding: 24px; }
@@ -207,7 +204,6 @@ input:disabled, textarea:disabled, select:disabled { background: #f0f2ee; }
   .account-settings .field { margin-bottom: 16px; }
   .account-settings button { margin-top: 0; }
   .page-width { padding: 32px 18px 18px; }
-  .site-footer { margin-top: 30px; padding: 22px 18px; }
   .landing { padding-top: 48px; }
   .landing-details { grid-template-columns: 1fr; gap: 28px; margin-top: 44px; }
   .auth-layout { display: block; padding-top: 30px; }
@@ -224,9 +220,7 @@ input:disabled, textarea:disabled, select:disabled { background: #f0f2ee; }
   .draft-list .row-actions { width: 100%; justify-content: space-between; }
   .editor-page { padding: 20px 16px; }
   .editor-title { align-items: flex-start; flex-direction: column; gap: 14px; margin: 18px 0 8px; }
-  .editor-title .eyebrow { font-size: .61rem; }
-  .save-state { text-align: left; }
-  .save-state span { font-size: .7rem; }
+  .save-state { flex-basis: auto; text-align: left; }
   .editor-toolbar { gap: 8px; padding: 14px 0 20px; }
   .editor-toolbar .button, .editor-toolbar .button-secondary { padding: 8px 10px; font-size: .76rem; }
   .editor-layout { display: block; padding-top: 22px; }

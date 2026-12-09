@@ -60,12 +60,10 @@ export default function Shell({ children, session, beforeLeave, onLeaveCancelled
         <img src="/logo.jpeg" alt="Lambang pada formulir sumber" width="49" height="49" />
         <span><strong>FO-018</strong><span>Pengajuan penelitian</span></span>
       </a>
-      <div className="header-meta"><span>FO-018-PTI.1.2026 · Revisi 0</span><span>Berlaku sejak 24 Februari 2026</span></div>
       {session && <div className="account"><span>{session.user.name}</span><button className="button-plain" type="button" disabled={busy} onClick={signOut}>{busy ? 'Keluar…' : 'Keluar'}</button></div>}
     </header>
     {session && <details className="account-settings"><summary>Keamanan akun · ubah kata sandi</summary><form onSubmit={changePassword}><div className="field"><label htmlFor="current-password">Kata sandi saat ini</label><input id="current-password" name="currentPassword" type="password" autoComplete="current-password" required maxLength={128} disabled={passwordBusy} /></div><div className="field"><label htmlFor="new-password">Kata sandi baru</label><input id="new-password" name="newPassword" type="password" autoComplete="new-password" required minLength={12} maxLength={128} disabled={passwordBusy} /><p className="field-help">12–128 karakter. Sesi di perangkat lain akan dicabut.</p></div><button className="button-secondary" type="submit" disabled={passwordBusy}>{passwordBusy ? 'Mengubah…' : 'Ubah kata sandi'}</button></form>{passwordNotice && <p className="success-text" role="status">{passwordNotice}</p>}</details>}
     {error && <div className="banner error" role="alert"><p>{error}</p>{authRequired && <p><a href="/login" target="_blank" rel="noopener">Masuk di tab baru</a> · <button className="button-link" type="button" disabled={busy || passwordBusy} onClick={() => void recoverSession()}>Perbarui sesi tanpa memuat ulang halaman</button>. Setelah sesi diperbarui, ulangi tindakan Anda.</p>}</div>}
     {children}
-    <footer className="site-footer">Alat bantu pengisian formulir. Bukan penerbitan atau pengesahan resmi institusi. Tanda tangan dan persetujuan dilakukan di luar aplikasi.</footer>
   </>;
 }
